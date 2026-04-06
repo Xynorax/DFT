@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_mbist_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_mbist" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="5,630.001 ns"></ZoomEndTime>
+      <Cursor1Time time="690.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="256"></NameColumnWidth>
+      <ValueColumnWidth column_width="154"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="6" />
+   <wvobject fp_name="/tb_mbist/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_mbist/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_mbist/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_mbist/pass" type="logic">
+      <obj_property name="ElementShortName">pass</obj_property>
+      <obj_property name="ObjectShortName">pass</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_mbist/CLK_PERIOD" type="array">
+      <obj_property name="ElementShortName">CLK_PERIOD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CLK_PERIOD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="group24" type="group">
+      <obj_property name="label">Instruction Sequencer</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/clk" type="logic">
+         <obj_property name="ElementShortName">clk</obj_property>
+         <obj_property name="ObjectShortName">clk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/reset" type="logic">
+         <obj_property name="ElementShortName">reset</obj_property>
+         <obj_property name="ObjectShortName">reset</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/start" type="logic">
+         <obj_property name="ElementShortName">start</obj_property>
+         <obj_property name="ObjectShortName">start</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/addr_done" type="logic">
+         <obj_property name="ElementShortName">addr_done</obj_property>
+         <obj_property name="ObjectShortName">addr_done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/en" type="logic">
+         <obj_property name="ElementShortName">en</obj_property>
+         <obj_property name="ObjectShortName">en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/dir" type="logic">
+         <obj_property name="ElementShortName">dir</obj_property>
+         <obj_property name="ObjectShortName">dir</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/load" type="logic">
+         <obj_property name="ElementShortName">load</obj_property>
+         <obj_property name="ObjectShortName">load</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/start_addr" type="array">
+         <obj_property name="ElementShortName">start_addr[7:0]</obj_property>
+         <obj_property name="ObjectShortName">start_addr[7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/pattern_sel" type="logic">
+         <obj_property name="ElementShortName">pattern_sel</obj_property>
+         <obj_property name="ObjectShortName">pattern_sel</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/we" type="logic">
+         <obj_property name="ElementShortName">we</obj_property>
+         <obj_property name="ObjectShortName">we</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/done" type="logic">
+         <obj_property name="ElementShortName">done</obj_property>
+         <obj_property name="ObjectShortName">done</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/pc" type="array">
+         <obj_property name="ElementShortName">pc[2:0]</obj_property>
+         <obj_property name="ObjectShortName">pc[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/instr_mem" type="array">
+         <obj_property name="ElementShortName">instr_mem[0:255][7:0]</obj_property>
+         <obj_property name="ObjectShortName">instr_mem[0:255][7:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/dir_i" type="logic">
+         <obj_property name="ElementShortName">dir_i</obj_property>
+         <obj_property name="ObjectShortName">dir_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/we_i" type="logic">
+         <obj_property name="ElementShortName">we_i</obj_property>
+         <obj_property name="ObjectShortName">we_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/pattern_i" type="logic">
+         <obj_property name="ElementShortName">pattern_i</obj_property>
+         <obj_property name="ObjectShortName">pattern_i</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/op_i" type="array">
+         <obj_property name="ElementShortName">op_i[1:0]</obj_property>
+         <obj_property name="ObjectShortName">op_i[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb_mbist/mbist_inst/instruction_sequencer_inst/ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
